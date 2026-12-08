@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Filmes</title>
+    <link rel="stylesheet" href="style.css">
+
+    
+</head>
+<body>
+    <h1>API Filmes</h1>
+    <form id="filmeForm">
+        <div>
+            <label for="titulo">Digite o Título:</label>
+            <input type="text" id="titulo" placeholder="Ex:  SpongeBob...">
+        </div>
+        <div>
+            <label for="ano">Digite o Ano:</label>
+            <input type="text" id="ano" placeholder="Ex: 2009..">
+        </div>
+        <div>
+            <label for="enredo">Enredo:</label>
+            <select id="enredo">
+                <option value="short">Curta duração (resumo rápido)</option>
+                <option value="full">Longa duração (história completa)</option>
+            </select>
+        </div>
+        <div>
+            <label for="genero">Gênero:</label>
+            <select id="genero">
+                <option value="">Todos</option>
+                <option value="Action">Ação</option>
+                <option value="Comedy">Comédia</option>
+                <option value="Drama">Drama</option>
+                <option value="Animation">Animação</option>
+                <option value="Horror">Terror</option>
+            </select>
+        </div>
+        <div>
+            <button type="submit" id="btnpesquisar">buscar</button>
+            <button type="button" id="btnlimpar">Limpar</button>
+        </div>
+    </form>
+
+    <div id="resultado"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
